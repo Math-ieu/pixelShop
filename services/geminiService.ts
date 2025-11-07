@@ -70,7 +70,7 @@ const handleApiResponse = (
  * @param hotspot The {x, y} coordinates on the image to focus the edit.
  * @returns A promise that resolves to the data URL of the edited image.
  */
-export const generateEditedImage = async (
+export const generateEditedImage = async ( 
     originalImage: File,
     userPrompt: string,
     hotspot: { x: number, y: number }
